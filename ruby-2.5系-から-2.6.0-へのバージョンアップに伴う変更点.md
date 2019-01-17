@@ -7,8 +7,8 @@
 - 一部のgemやRake taskが実行できないという不具合が発生する可能性があります
 
 # 対応
-## [drecom/centos-rails](https://github.com/drecom/drecom-centos-rails)を利用する
-- 今回のアップデートより、[drecom/centos-rails](https://github.com/drecom/drecom-centos-rails)を作成します
+## WIP: [drecom/centos-rails](https://github.com/drecom/drecom-centos-rails)を利用する
+- 今回のアップデートより、[drecom/centos-rails](https://github.com/drecom/drecom-centos-rails)を作成した
   - ruby 2.6系の実行環境 + 弊社Drecomでよく使うgemなどが最低限動く + node.js, yarnをインストールしたimage
 - Railsを使いたい場合はこちらをご利用ください
 
