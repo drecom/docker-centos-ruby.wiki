@@ -1,4 +1,3 @@
-# 2.5系 -> 2.6.0へのバージョンアップについて
 ## 基本事項
 - [2.6.0](https://github.com/drecom/docker-centos-ruby/blob/2.6.0/Dockerfile)以降のバージョンより使用しないパッケージを排除し`gem install rails && rails new`が最低限できる状態のDocker imageを提供する方針となります
 - 2.6.0以降では、それ以外のパッケージを使用する場合は自前のDockerfileでbuildしていただく必要があります
