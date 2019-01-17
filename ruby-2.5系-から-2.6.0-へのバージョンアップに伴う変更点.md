@@ -8,7 +8,7 @@
 
 # 対応
 ## WIP: [drecom/centos-rails](https://github.com/drecom/drecom-centos-rails)を利用する
-- 今回のアップデートより、[drecom/centos-rails](https://github.com/drecom/drecom-centos-rails)を作成した
+- [drecom/centos-rails](https://github.com/drecom/drecom-centos-rails)
   - ruby 2.6系の実行環境 + 弊社Drecomでよく使うgemなどが最低限動く + node.js, yarnをインストールしたimage
 - Railsを使いたい場合はこちらをご利用ください
 
